@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="370" viewBox="0 0 900 370" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" role="img" aria-label="Benjamín Neculqueo, Analista de Datos y Desarrollador Junior">
+<style>.l{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateX(-8px)}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.l,.c{animation:none}}</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0e7490"/><stop offset=".55" stop-color="#6d28d9"/><stop offset="1" stop-color="#be185d"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="368" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="1" y="44" width="898" height="2" fill="url(#g)"/>
+<circle cx="26" cy="23" r="6" fill="#ff5f57"/><circle cx="46" cy="23" r="6" fill="#febc2e"/><circle cx="66" cy="23" r="6" fill="#28c840"/>
+<text x="450" y="28" text-anchor="middle" font-size="13" fill="#59636e">benjamin@github: ~</text>
+<text class="l" style="animation-delay:0s" x="48" y="135" font-size="19" fill="url(#g)" xml:space="preserve">██████╗ ███╗   ██╗</text>
+<text class="l" style="animation-delay:.08s" x="48" y="157" font-size="19" fill="url(#g)" xml:space="preserve">██╔══██╗████╗  ██║</text>
+<text class="l" style="animation-delay:.16s" x="48" y="179" font-size="19" fill="url(#g)" xml:space="preserve">██████╔╝██╔██╗ ██║</text>
+<text class="l" style="animation-delay:.24s" x="48" y="201" font-size="19" fill="url(#g)" xml:space="preserve">██╔══██╗██║╚██╗██║</text>
+<text class="l" style="animation-delay:.32s" x="48" y="223" font-size="19" fill="url(#g)" xml:space="preserve">██████╔╝██║ ╚████║</text>
+<text class="l" style="animation-delay:.4s" x="48" y="245" font-size="19" fill="url(#g)" xml:space="preserve">╚═════╝ ╚═╝  ╚═══╝</text>
+<text x="48" y="305" font-size="13" fill="#59636e">$ disponible para trabajar<tspan class="c" fill="#0e7490"> ▋</tspan></text>
+<text class="l" x="350" y="90" font-size="24" font-weight="bold" fill="#1f2328">Benjamín Neculqueo</text>
+<rect x="350" y="102" width="500" height="1" fill="#d0d7de"/>
+<text class="l" style="animation-delay:.2s" x="350" y="134" font-size="15"><tspan fill="#0e7490" font-weight="bold">Rol</tspan><tspan x="465" fill="#1f2328">Analista de Datos · Dev Junior</tspan></text>
+<text class="l" style="animation-delay:.32s" x="350" y="162" font-size="15"><tspan fill="#0e7490" font-weight="bold">Ubicación</tspan><tspan x="465" fill="#1f2328">Santiago, Chile</tspan></text>
+<text class="l" style="animation-delay:.44s" x="350" y="190" font-size="15"><tspan fill="#0e7490" font-weight="bold">Datos</tspan><tspan x="465" fill="#1f2328">Python · SQL · ETL</tspan></text>
+<text class="l" style="animation-delay:.56s" x="350" y="218" font-size="15"><tspan fill="#0e7490" font-weight="bold">Backend</tspan><tspan x="465" fill="#1f2328">Node.js · C# / .NET</tspan></text>
+<text class="l" style="animation-delay:.68s" x="350" y="246" font-size="15"><tspan fill="#0e7490" font-weight="bold">Frontend</tspan><tspan x="465" fill="#1f2328">React · TypeScript · Astro</tspan></text>
+<text class="l" style="animation-delay:.8s" x="350" y="274" font-size="15"><tspan fill="#0e7490" font-weight="bold">Bases</tspan><tspan x="465" fill="#1f2328">PostgreSQL · SQL Server</tspan></text>
+<text class="l" style="animation-delay:.92s" x="350" y="302" font-size="15"><tspan fill="#0e7490" font-weight="bold">Cloud</tspan><tspan x="465" fill="#1f2328">AWS (S3, RDS) · Docker</tspan></text>
+<text class="l" style="animation-delay:1.04s" x="350" y="330" font-size="15"><tspan fill="#0e7490" font-weight="bold">Idiomas</tspan><tspan x="465" fill="#1f2328">Español · Inglés B2</tspan></text>
+</svg>
