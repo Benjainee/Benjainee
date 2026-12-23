@@ -12,7 +12,7 @@
 
 ## 👋 Sobre mí
 
-Soy **Analista Programador** (INACAP) con certificación en **Análisis de Datos de Google**. Trabajo con datos y desarrollo: procesos ETL, automatización de reportes y aplicaciones web de principio a fin.
+Soy **Analista Programador** (INACAP) con certificación en **Análisis de Datos de Google**. Experiencia en Data y Developer : construyo procesos ETL y reportes automatizados sobre SQL Server y PostgreSQL, y desarrollo aplicaciones web y APIs con C# (.NET), Node.js y React.
 
 - 🔭 Desarrollo **sistemas de venta, inventario, reservas y sitios web** como freelance
 - 📊 Busco oportunidades como **Analista de Datos** o **Desarrollador Junior**
